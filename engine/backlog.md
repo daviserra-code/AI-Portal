@@ -41,8 +41,8 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] use: Using AI with your photos: editing, sorting and what is fair to change
 - [x] live-with-it: AI and music: generated songs, copied voices and artists' rights
 - [x] understand: What is a small language model, and why run AI on your own device?
-- [ ] super-intelligence: What is recursive self-improvement, and should we worry about it?
-- [ ] use: Using AI in a small business: where it pays off first
+- [x] super-intelligence: What is recursive self-improvement, and should we worry about it?
+- [x] use: Using AI in a small business: where it pays off first
 - [ ] live-with-it: AI and your bank: fraud checks, credit decisions and your rights
 - [ ] understand: What is a reasoning model, and why does AI 'think' before it answers?
 - [ ] use: Using AI to find a job: CVs, cover letters and interview practice
