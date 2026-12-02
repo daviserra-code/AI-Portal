@@ -40,7 +40,7 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] super-intelligence: Who is trying to build superintelligence, and what have they promised?
 - [x] use: Using AI with your photos: editing, sorting and what is fair to change
 - [x] live-with-it: AI and music: generated songs, copied voices and artists' rights
-- [ ] understand: What is a small language model, and why run AI on your own device?
+- [x] understand: What is a small language model, and why run AI on your own device?
 - [x] super-intelligence: What is recursive self-improvement, and should we worry about it?
 - [x] use: Using AI in a small business: where it pays off first
 - [ ] live-with-it: AI and your bank: fraud checks, credit decisions and your rights
