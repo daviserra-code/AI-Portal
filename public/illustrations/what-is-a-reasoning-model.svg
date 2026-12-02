@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFDF6"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <rect x="374" y="74" width="420" height="540" fill="#121212"/>
+    <rect x="360" y="60" width="420" height="540" fill="#B8F2D0" stroke="#121212" stroke-width="8"/>
+    <polyline points="410,130 450,118 490,136 530,120 570,134 610,122" fill="none" stroke="#121212" stroke-width="5"/>
+    <polyline points="410,185 445,172 480,190 515,176 550,188" fill="none" stroke="#121212" stroke-width="5"/>
+    <polyline points="580,182 620,170 660,186 700,174 730,182" fill="none" stroke="#121212" stroke-width="5"/>
+    <line x1="575" y1="166" x2="735" y2="196" stroke="#121212" stroke-width="5"/>
+    <polyline points="410,240 455,228 500,246 545,230 590,242 635,228 680,240" fill="none" stroke="#121212" stroke-width="5"/>
+    <polyline points="410,295 450,282 490,300 530,286" fill="none" stroke="#121212" stroke-width="5"/>
+    <path d="M560 292 L585 270 L610 292 L635 270" fill="none" stroke="#121212" stroke-width="5"/>
+    <polyline points="410,350 450,338 490,354 530,340 570,352 610,338 650,350" fill="none" stroke="#121212" stroke-width="5"/>
+    <line x1="410" y1="395" x2="440" y2="425" stroke="#121212" stroke-width="5"/>
+    <line x1="440" y1="395" x2="410" y2="425" stroke="#121212" stroke-width="5"/>
+    <polyline points="470,410 510,398 550,414 590,400 630,412" fill="none" stroke="#121212" stroke-width="5"/>
+    <line x1="410" y1="462" x2="730" y2="462" stroke="#121212" stroke-width="5"/>
+    <rect x="560" y="488" width="170" height="72" fill="#FFD23F" stroke="#121212" stroke-width="8"/>
+    <polyline points="590,526 620,512 650,530 690,514 705,522" fill="none" stroke="#121212" stroke-width="5"/>
+    <polygon points="884,150 934,190 734,440 698,456 694,416" fill="#121212"/>
+    <polygon points="870,136 920,176 720,426 684,442 680,402" fill="#CFD8FF" stroke="#121212" stroke-width="8"/>
+    <line x1="700" y1="377" x2="745" y2="413" stroke="#121212" stroke-width="5"/>
+    <polygon points="680,402 684,442 702,434" fill="#121212"/>
+    <polygon points="870,136 920,176 942,148 892,108" fill="#FFB3C7" stroke="#121212" stroke-width="8"/>
+    <line x1="850" y1="160" x2="900" y2="200" stroke="#121212" stroke-width="5"/>
+  </g>
+</svg>
