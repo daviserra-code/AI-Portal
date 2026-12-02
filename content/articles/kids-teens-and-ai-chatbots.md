@@ -10,7 +10,7 @@ approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/kids-teens-and-ai-chatbots.svg
 imageAlt: "A large pink phone and a smaller phone, each showing a chat bubble, sheltering under an open umbrella."
-metaTitle: "Kids, teens and AI chatbots: a guide for parents"
+metaTitle: "AI chatbots for teens: a parent's guide"
 metaDescription: "How many teens use AI chatbots, the age rules, the parental controls that exist, the risks of AI companions, and practical steps for parents."
 shortAnswer: "Most teenagers already use AI chatbots, mainly for schoolwork, and most chatbots allow users from age 13 with a parent's permission (Claude requires 18). ChatGPT and Google's Gemini offer parental controls, but independent testers found they often fail, so treat them as a seatbelt, not a guardian. The biggest documented risks come from long, emotional conversations, especially with AI companion apps, so talk with your child about what chatbots are and keep real people in the loop."
 sources:
