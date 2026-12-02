@@ -10,7 +10,7 @@ approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/how-chatbots-work.svg
 imageAlt: "A green chat bubble with lines of writing, a short line leading to a row of four tiles, the last one yellow and raised a little above the others."
-metaTitle: "How does an AI chatbot work? A plain-English guide"
+metaTitle: "How AI chatbots work: a plain English guide"
 metaDescription: "Training, tokens, next-word prediction, context windows, web search and memory: how chatbots like ChatGPT, Claude and Gemini work, with no maths."
 shortAnswer: "An AI chatbot runs on a large language model: a program trained on a vast amount of text until it became very good at predicting which chunk of text comes next. When you ask something, it writes the reply one small piece at a time, using your conversation as its only short-term memory, and it can call tools such as web search to fetch facts it was never trained on. It produces likely-sounding text, not checked facts, so anything important still needs checking."
 sources:
