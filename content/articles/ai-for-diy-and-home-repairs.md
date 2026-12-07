@@ -5,7 +5,8 @@ pillar: use
 format: Guide
 author: davide-serra
 datePublished: "2026-12-07"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-diy-and-home-repairs.svg
 imageAlt: "A phone showing a photo of a dripping tap, next to a wrench, and a yellow warning triangle standing beside it."

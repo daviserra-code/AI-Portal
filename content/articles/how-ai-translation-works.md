@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-07"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/how-ai-translation-works.svg
 imageAlt: "Two speech bubbles of different colours joined by a curved arrow, with a small earbud resting below them."
