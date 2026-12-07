@@ -5,7 +5,8 @@ pillar: use
 format: Guide
 author: davide-serra
 datePublished: "2026-11-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-small-business.svg
 imageAlt: "A shop counter with a sheet of paper and a laptop showing a chat bubble, under a striped awning, with a yellow price tag hanging from the corner of the awning."

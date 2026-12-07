@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-11-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-recursive-self-improvement.svg
 imageAlt: "Three purple pencils rising in a row, each bigger than the last, with a drawn line curling from each pencil tip to the next pencil, and a small yellow star above the largest."
