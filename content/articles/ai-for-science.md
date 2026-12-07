@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-06"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-science.svg
 imageAlt: "A lilac laboratory flask with a thin wisp rising from it, next to a pale blue staircase of four steps with a small pink pill capsule on the second step and a yellow sun above the top."
