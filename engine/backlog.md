@@ -40,17 +40,27 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] super-intelligence: Who is trying to build superintelligence, and what have they promised?
 - [x] use: Using AI with your photos: editing, sorting and what is fair to change
 - [x] live-with-it: AI and music: generated songs, copied voices and artists' rights
-- [ ] understand: What is a small language model, and why run AI on your own device?
+- [x] understand: What is a small language model, and why run AI on your own device?
 - [x] super-intelligence: What is recursive self-improvement, and should we worry about it?
 - [x] use: Using AI in a small business: where it pays off first
 - [x] live-with-it: AI and your bank: fraud checks, credit decisions and your rights
 - [x] understand: What is a reasoning model, and why does AI 'think' before it answers?
-- [ ] use: Using AI to find a job: CVs, cover letters and interview practice
-- [ ] live-with-it: AI at work: monitoring, hiring algorithms and your rights
+- [x] use: Using AI to find a job: CVs, cover letters and interview practice
+- [x] live-with-it: AI at work: monitoring, hiring algorithms and your rights
 - [x] super-intelligence: Could AI help cure diseases? What AI for science has actually done
-- [ ] understand: How does AI translation work, and how good is it now?
-- [ ] use: Using AI for home repairs and DIY: photos, steps and safety
+- [x] understand: How does AI translation work, and how good is it now?
+- [x] use: Using AI for home repairs and DIY: photos, steps and safety
 - [ ] live-with-it: AI in the news: who writes what you read, and how to tell
 - [ ] super-intelligence: What would a pause on advanced AI mean, and who is calling for one?
 - [ ] understand: What is synthetic data, and why are AIs trained on AI-made text?
 - [ ] use: Using AI to plan workouts and track your fitness
+- [ ] understand: What is retrieval (RAG), and how does a chatbot look things up in your documents?
+- [ ] use: Using AI with spreadsheets: formulas, tidy data and charts
+- [ ] live-with-it: Someone made a deepfake of me: what to do and where to report it
+- [ ] super-intelligence: What is AI interpretability, and can we see inside a model?
+- [ ] understand: Why does AI give a different answer when you ask the same question twice?
+- [ ] use: Using AI in the garden: identifying plants, spotting problems and planning beds
+- [ ] live-with-it: AI and your home: tenant screening, valuations and your rights
+- [ ] super-intelligence: What do AI safety institutes actually test?
+- [ ] understand: What is an embedding, and how does AI find things that are alike?
+- [ ] live-with-it: AI in policing: facial recognition, predictive tools and your rights

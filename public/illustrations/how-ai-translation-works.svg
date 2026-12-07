@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFDF6"/>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M184 124 H554 V354 H334 L264 424 V354 H184 Z" fill="#121212" stroke-width="8"/>
+    <path d="M170 110 H540 V340 H320 L250 410 V340 H170 Z" fill="#B8F2D0" stroke-width="8"/>
+    <line x1="230" y1="180" x2="480" y2="180" stroke-width="8"/>
+    <line x1="230" y1="230" x2="440" y2="230" stroke-width="8"/>
+    <line x1="230" y1="280" x2="380" y2="280" stroke-width="8"/>
+    <path d="M684 274 H1054 V504 H974 V574 L904 504 H684 Z" fill="#121212" stroke-width="8"/>
+    <path d="M670 260 H1040 V490 H960 V560 L890 490 H670 Z" fill="#CFD8FF" stroke-width="8"/>
+    <rect x="730" y="320" width="60" height="40" fill="#FFFFFF" stroke-width="5"/>
+    <rect x="810" y="320" width="170" height="40" fill="#FFFFFF" stroke-width="5"/>
+    <rect x="730" y="390" width="140" height="40" fill="#FFFFFF" stroke-width="5"/>
+    <path d="M560 170 C 680 120, 800 150, 830 230" fill="none" stroke-width="8"/>
+    <polyline points="796,212 832,244 852,200" fill="none" stroke-width="8"/>
+    <g transform="rotate(-25 378 520)">
+      <ellipse cx="378" cy="418" rx="26" ry="16" fill="#FFFFFF" stroke-width="5"/>
+      <rect x="360" y="490" width="36" height="120" fill="#FFFFFF" stroke-width="8"/>
+      <circle cx="378" cy="480" r="58" fill="#FFFFFF" stroke-width="8"/>
+      <circle cx="378" cy="480" r="24" fill="#FFD23F" stroke-width="5"/>
+      <path d="M460 448 Q 482 480 460 512" fill="none" stroke-width="5"/>
+      <path d="M492 428 Q 526 480 492 532" fill="none" stroke-width="5"/>
+    </g>
+  </g>
+</svg>

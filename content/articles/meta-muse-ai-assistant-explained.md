@@ -32,7 +32,7 @@ sources:
     url: >-
       https://www.theguardian.com/technology/2026/nov/24/have-you-downloaded-metas-ai-assistant-muse-or-do-you-plan-to
 image: /illustrations/meta-muse-ai-assistant-explained.svg
-imageAlt: ''
+imageAlt: 'A phone showing a chat bubble next to a shopping bag with a yellow tag'
 ---
 Meta's new assistant, Muse, became available in the UK on 24 November 2026, [the BBC reports](https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss). It was already out in the US, Canada and Australia. According to [the Guardian](https://www.theguardian.com/technology/2026/nov/24/have-you-downloaded-metas-ai-assistant-muse-or-do-you-plan-to), the app has been a hit in the US, ranking first on Google's free app store and second on Apple's.
 
