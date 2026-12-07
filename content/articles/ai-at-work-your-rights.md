@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Guide
 author: davide-serra
 datePublished: "2026-12-04"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-at-work-your-rights.svg
 imageAlt: "A large magnifying glass hovering next to a pink office chair, with a yellow stopwatch on the floor nearby."

@@ -5,7 +5,8 @@ pillar: use
 format: Guide
 author: davide-serra
 datePublished: "2026-12-04"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-job-hunting.svg
 imageAlt: "A CV page with a blank photo box and lines of text, a yellow pencil lying across it, and a speech bubble with three dots beside it."
