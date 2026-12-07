@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-02"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-a-reasoning-model.svg
 imageAlt: "A sheet of paper covered in scribbled working-out lines, with a pencil resting against its edge and a yellow box at the bottom of the page."

@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-02"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-and-your-bank.svg
 imageAlt: "A pink bank card with a yellow chip, a magnifying glass over its corner, and a small stack of coins beside it."
