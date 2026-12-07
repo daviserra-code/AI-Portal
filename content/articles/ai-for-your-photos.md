@@ -5,7 +5,8 @@ pillar: use
 format: Guide
 author: davide-serra
 datePublished: "2026-11-27"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-your-photos.svg
 imageAlt: "A tilted photo print of green hills under a yellow sun, with an eraser rubbing out a dotted square in one corner, and a magnifying glass beside it."

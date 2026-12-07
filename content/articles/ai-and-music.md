@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2026-11-27"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-and-music.svg
 imageAlt: "A pink record player with a black record and a yellow centre label, next to a white microphone on a stand."
