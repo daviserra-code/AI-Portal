@@ -47,7 +47,7 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] understand: What is a reasoning model, and why does AI 'think' before it answers?
 - [x] use: Using AI to find a job: CVs, cover letters and interview practice
 - [x] live-with-it: AI at work: monitoring, hiring algorithms and your rights
-- [ ] super-intelligence: Could AI help cure diseases? What AI for science has actually done
+- [x] super-intelligence: Could AI help cure diseases? What AI for science has actually done
 - [x] understand: How does AI translation work, and how good is it now?
 - [x] use: Using AI for home repairs and DIY: photos, steps and safety
 - [ ] live-with-it: AI in the news: who writes what you read, and how to tell
