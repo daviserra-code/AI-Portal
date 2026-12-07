@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-11-29"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-a-small-language-model.svg
 imageAlt: "A green phone showing a yellow and a blue speech bubble, with a broken line running from it to a small cloud in the distance."
