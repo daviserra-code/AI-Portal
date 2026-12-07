@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-11-20"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-a-frontier-model.svg
 imageAlt: "A tall purple block standing on a measuring ruler beside three shorter blocks, with a yellow flag planted on top of the tallest one."

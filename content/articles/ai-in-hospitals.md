@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2026-11-20"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-in-hospitals.svg
 imageAlt: "A pink clipboard with a white sheet of notes, a microphone on a stand beside it, and a magnifying glass over a scan with a yellow dot."
