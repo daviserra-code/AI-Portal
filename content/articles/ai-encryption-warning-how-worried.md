@@ -8,7 +8,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: '2026-12-04'
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 metaTitle: Could AI break encryption? How worried to be
 metaDescription: >-
