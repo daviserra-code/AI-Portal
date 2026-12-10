@@ -8,7 +8,8 @@ pillar: super-intelligence
 format: News explainer
 author: davide-serra
 datePublished: '2026-12-10'
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 metaTitle: Why has Anthropic banned Claude from cracking encryption?
 metaDescription: >-
