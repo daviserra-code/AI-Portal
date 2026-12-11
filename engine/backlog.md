@@ -19,7 +19,7 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] live-with-it: AI companions and loneliness: what the research says
 - [ ] super-intelligence: What is AGI, and how would we know it had arrived?
 - [ ] use: Using AI for money questions: budgeting, bills and what not to share
-- [ ] understand: How does AI search work, and why do answers cite sources?
+- [x] understand: How does AI search work, and why do answers cite sources?
 - [x] live-with-it: Will AI take my job? What the evidence says so far
 - [x] super-intelligence: What do AI labs mean by 'alignment'?
 - [x] use: Using AI on your phone: assistants built into Android and iPhone
@@ -50,7 +50,7 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] super-intelligence: Could AI help cure diseases? What AI for science has actually done
 - [x] understand: How does AI translation work, and how good is it now?
 - [x] use: Using AI for home repairs and DIY: photos, steps and safety
-- [ ] live-with-it: AI in the news: who writes what you read, and how to tell
+- [x] live-with-it: AI in the news: who writes what you read, and how to tell
 - [ ] super-intelligence: What would a pause on advanced AI mean, and who is calling for one?
 - [ ] understand: What is synthetic data, and why are AIs trained on AI-made text?
 - [ ] use: Using AI to plan workouts and track your fitness
