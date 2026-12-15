@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-13"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-pause-explained.svg
 imageAlt: "A large lilac pause button on a stand, next to a computer chip and a small yellow hourglass."
