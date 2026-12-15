@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFDF6"/>
+  <line x1="120" y1="560" x2="1080" y2="560" stroke="#121212" stroke-width="8" stroke-linecap="round"/>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="304" y="164" width="340" height="340" fill="#121212" stroke-width="8"/>
+    <rect x="290" y="150" width="340" height="340" fill="#E3D0FF" stroke-width="8"/>
+    <rect x="378" y="230" width="58" height="180" fill="#FFFFFF" stroke-width="8"/>
+    <rect x="484" y="230" width="58" height="180" fill="#FFFFFF" stroke-width="8"/>
+    <rect x="340" y="490" width="240" height="70" fill="#CFD8FF" stroke-width="8"/>
+  </g>
+  <g stroke="#121212" stroke-linecap="round" stroke-width="5">
+    <line x1="735" y1="330" x2="735" y2="306"/><line x1="735" y1="530" x2="735" y2="554"/><line x1="700" y1="365" x2="676" y2="365"/><line x1="900" y1="365" x2="924" y2="365"/><line x1="778" y1="330" x2="778" y2="306"/><line x1="778" y1="530" x2="778" y2="554"/><line x1="700" y1="408" x2="676" y2="408"/><line x1="900" y1="408" x2="924" y2="408"/><line x1="821" y1="330" x2="821" y2="306"/><line x1="821" y1="530" x2="821" y2="554"/><line x1="700" y1="451" x2="676" y2="451"/><line x1="900" y1="451" x2="924" y2="451"/><line x1="864" y1="330" x2="864" y2="306"/><line x1="864" y1="530" x2="864" y2="554"/><line x1="700" y1="494" x2="676" y2="494"/><line x1="900" y1="494" x2="924" y2="494"/>
+  </g>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="700" y="330" width="200" height="200" fill="#FFFFFF" stroke-width="8"/>
+    <rect x="750" y="380" width="100" height="100" fill="#E3D0FF" stroke-width="5"/>
+  </g>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="975" y="400" width="80" height="14" fill="#FFFFFF" stroke-width="5"/>
+    <rect x="975" y="546" width="80" height="14" fill="#FFFFFF" stroke-width="5"/>
+    <polygon points="985,414 1045,414 1015,480 985,546 1045,546 1015,480" fill="#FFD23F" stroke-width="5"/>
+  </g>
+</svg>

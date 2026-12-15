@@ -160,5 +160,29 @@
     "title": "Elon Musk speaks of a \"Tesla Superintelligence team\" and an \"SI chip\" at Tesla's shareholder meeting",
     "summary": "At Tesla's annual meeting in Texas, Musk used \"superintelligence\" for Tesla's own AI, mentioning a team \"now called the Tesla Superintelligence team\", \"the Tesla superintelligence that's in the car\" and \"the underlying AI chip or SI chip\". He also said \"It's fair to call it superintelligence if it solves Riemann\".",
     "source": "https://teslanorth.com/2026/12/03/tesla-2026-shareholder-meeting-transcript-what-elon-musk-said/"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "The Air Force and Space Force rename their data and AI office for \"super intelligence\"",
+    "summary": "The Department of the Air Force's office became the Office of the Chief Data and Super Intelligence Officer, citing Executive Order 14434. ExecutiveGov said the move extends the Department of War's \"SI\" terminology to the Air Force and the US Space Force. Officer Susan Davenport said the department is \"entering a new era in how we use data and Super Intelligence\".",
+    "source": "https://www.executivegov.com/articles/air-force-ussf-chief-data-super-intelligence-office-redesignation"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "NIST publishes a draft Super Intelligence Risk Management Framework 2.0",
+    "summary": "The draft is the first update to NIST's 2023 AI Risk Management Framework, now renamed. It keeps the existing structure and adds a call to track how often people override, reject or change AI outputs. Public comments are open until February 8, 2027.",
+    "source": "https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Anthropic economists see a better than even chance of AI \"vastly more capable than the best humans\" by 2028",
+    "summary": "In a paper on the acceleration of AI capabilities, Anthropic's economists gave their \"subjective guess\" that, \"absent further efforts to pace AI progress\", AI will more likely than not be \"vastly more capable than the best humans at most cognitive tasks\" by the end of 2028. The analysis covers 219 scenarios. The paper does not use the word superintelligence.",
+    "source": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Trump orders civilian agencies to use \"super intelligence\" to find cyber weaknesses",
+    "summary": "National Security Presidential Memorandum 19 gives civilian agencies 30 days to identify internet-facing systems and 90 days to assess their security risks, with outdated systems to be removed or replaced within a year if funding allows. Nextgov/FCW quoted a senior official saying the administration is \"specifically calling out the use of superintelligence to run those scans\".",
+    "source": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/"
   }
 ]
