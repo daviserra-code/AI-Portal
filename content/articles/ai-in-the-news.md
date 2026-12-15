@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-11"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-in-the-news.svg
 imageAlt: "An open newspaper with a magnifying glass over one column of text, and a yellow pencil lying beside it."

@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-11"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/how-ai-search-works.svg
 imageAlt: "A magnifying glass lying on a stack of three paper pages, with a thread running from the top page up to a speech bubble that holds a few lines and a yellow dot."
