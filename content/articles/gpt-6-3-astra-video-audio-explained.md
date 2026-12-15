@@ -8,7 +8,8 @@ pillar: whats-new
 format: News explainer
 author: davide-serra
 datePublished: '2026-12-12'
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 metaTitle: 'GPT-6.3 Astra: what OpenAI''s video and audio upgrade means'
 metaDescription: >-
