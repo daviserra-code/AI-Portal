@@ -51,7 +51,7 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] understand: How does AI translation work, and how good is it now?
 - [x] use: Using AI for home repairs and DIY: photos, steps and safety
 - [x] live-with-it: AI in the news: who writes what you read, and how to tell
-- [ ] super-intelligence: What would a pause on advanced AI mean, and who is calling for one?
+- [x] super-intelligence: What would a pause on advanced AI mean, and who is calling for one?
 - [ ] understand: What is synthetic data, and why are AIs trained on AI-made text?
 - [ ] use: Using AI to plan workouts and track your fitness
 - [ ] understand: What is retrieval (RAG), and how does a chatbot look things up in your documents?
