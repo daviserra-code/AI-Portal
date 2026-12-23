@@ -16,4 +16,4 @@ Every correction is listed here, newest first, with a link to the article.
 
 | Date | Article | What we corrected |
 | --- | --- | --- |
-| | No corrections yet | |
+| 23 December 2026 | [Why is the US Congress making it harder to sell AI chips to China?](/super-intelligence/us-ai-chip-export-controls-china) | Clarified the bill's chip-security safeguards and the scope of export controls on allied suppliers. |
