@@ -184,5 +184,29 @@
     "title": "Trump orders civilian agencies to use \"super intelligence\" to find cyber weaknesses",
     "summary": "National Security Presidential Memorandum 19 gives civilian agencies 30 days to identify internet-facing systems and 90 days to assess their security risks, with outdated systems to be removed or replaced within a year if funding allows. Nextgov/FCW quoted a senior official saying the administration is \"specifically calling out the use of superintelligence to run those scans\".",
     "source": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "G20 leaders call AI \"Super Intelligence\" in the Doral Declaration",
+    "summary": "The declaration from the G20 summit in Miami uses \"Super Intelligence (SI)\" throughout. A footnote says it does so \"out of respect for the Presidency\" and notes that some countries call it Artificial Intelligence. Leaders pledge to encourage \"secure and trustworthy\" public-sector use of SI and to prepare workers for an \"SI-powered job market\".",
+    "source": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Anthropic proposes independent evaluators inside frontier AI companies",
+    "summary": "Anthropic published seven principles for laws that would place independent verification organisations inside frontier AI developers. It says they should focus first on catastrophic risks such as loss of control and \"automated AI research and development (including recursive self-improvement)\", and that their reports should be public. Anthropic calls the practice still experimental.",
+    "source": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Four US states sue AI labs to stop \"recursive self-improvement\" without oversight",
+    "summary": "Kentucky, New Mexico, New Hampshire and Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba and DeepSeek in federal court in Rhode Island. They seek an injunction requiring independent monitors before high-risk models are released and barring AI from expanding its own capabilities through \"recursive self-improvement\" with little or no human involvement. Anthropic said it disagrees with the claims.",
+    "source": "https://srnnews.com/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "The Labor Department and the Super Intelligence Force launch an \"SI Workforce Hub\"",
+    "summary": "The US Labor Department, working with the White House Super Intelligence Force, launched siworkforcehub.gov to track AI's effect on jobs, combining federal data with data from more than 40 companies including Anthropic, Google and Microsoft. Its first analysis says SI is \"transforming jobs more than replacing workers\".",
+    "source": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/"
   }
 ]
