@@ -8,7 +8,8 @@ pillar: super-intelligence
 format: News explainer
 author: davide-serra
 datePublished: '2026-12-23'
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 metaTitle: US Congress passes AI chip export bill aimed at China
 metaDescription: >-
