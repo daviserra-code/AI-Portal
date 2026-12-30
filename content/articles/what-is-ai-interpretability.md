@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-ai-interpretability.svg
 imageAlt: "A purple cardboard box with its lid flipped open and a window in its side showing coloured dots joined by lines, with a blue magnifying glass held up to the window."

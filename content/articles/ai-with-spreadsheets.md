@@ -5,7 +5,8 @@ pillar: use
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-with-spreadsheets.svg
 imageAlt: "A blue spreadsheet grid with one yellow cell holding a tick, next to a white card showing a bar chart with a lilac speech bubble above it."

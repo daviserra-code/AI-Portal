@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/deepfake-of-me-what-to-do.svg
 imageAlt: "A pink phone whose screen shows a plain white figure crossed out, between a green clipboard with a tick and a yellow flag on a pole."
