@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-rag.svg
 imageAlt: "A green card-index drawer full of white cards, with one yellow card flying out of it towards a speech bubble and a magnifying glass below it."

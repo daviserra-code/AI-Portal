@@ -5,7 +5,8 @@ pillar: use
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-workouts-and-fitness.svg
 imageAlt: "A periwinkle kettlebell beside a smartwatch showing a heartbeat line, with a green chat bubble above the watch and a small yellow stopwatch on the floor between them."
