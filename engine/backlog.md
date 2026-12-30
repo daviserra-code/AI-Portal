@@ -1,6 +1,6 @@
 # Evergreen topics backlog
 
-The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen.md`) drafts the next unticked topics, top first, and ticks them. The editor can reorder, add or delete lines at any time.
+The writer runs (see `engine/prompts/evergreen.md`) and the daily engine, on any day with no news draft, take the next unticked topics, top first, and tick them in their drafts pull request. A topic already ticked in an open pull request is skipped. The editor can reorder, add or delete lines at any time.
 
 - [x] live-with-it: Can you trust AI with health questions?
 - [x] live-with-it: AI voice clones: how the scams work and how to protect your family

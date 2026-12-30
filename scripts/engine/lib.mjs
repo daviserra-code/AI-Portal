@@ -107,7 +107,11 @@ export function rank(story) {
     independent: outlets.size,
     sources: sources.size,
     score: outlets.size * 3 + sources.size + best,
-    eligible: outlets.size >= 2,
+    // Two independent outlets, or one independent outlet plus the primary source itself (the
+    // company's or regulator's own announcement). Loosened on 2026-12-30: two outlets alone left
+    // most days with no candidate at all.
+    official: story.some((i) => i.official),
+    eligible: outlets.size >= 2 || (outlets.size >= 1 && story.some((i) => i.official)),
     sections,
   };
 }

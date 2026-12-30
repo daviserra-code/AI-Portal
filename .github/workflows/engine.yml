@@ -1,5 +1,6 @@
 name: Content engine
-# Daily: reads the feeds, picks at most 2 stories, drafts them with Claude and opens a "Drafts"
+# Daily: reads the feeds, picks at most 2 stories (or, on a day with none, the next backlog topic),
+# drafts them with Claude and opens a "Drafts"
 # pull request for the editor (engine/README.md). Nothing is published until the editor approves.
 on:
   schedule:
@@ -27,11 +28,14 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # On a pull request that changes the engine, draft one story to prove the prompts and API
+      # On a pull request that changes the engine, draft one story and one backlog topic to prove the prompts and API
       # calls work. That draft stays on the runner; only the daily run opens a drafts PR.
+      # GH_TOKEN lets the engine read open pull requests, so it never redrafts a story or a
+      # backlog topic that is already waiting for the editor (scripts/engine/pending.mjs).
       - name: Draft
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/engine/draft.mjs ${{ github.event_name == 'pull_request' && '--picks 1 --test' || '--picks 2' }} --out engine-drafts.md
 
       - name: Illustrate the new drafts
@@ -56,7 +60,7 @@ jobs:
           git config user.name "AI-Portal content engine"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$BRANCH"
-          git add content/articles public/illustrations engine/seen.json
+          git add content/articles public/illustrations engine/seen.json engine/backlog.md
           git commit -m "Drafts for $DAY"
           git push -u origin "$BRANCH"
           FILES=$(git diff --name-only HEAD~1 -- content)
