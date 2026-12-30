@@ -53,8 +53,8 @@ The writer (Monday, Wednesday, Friday and Sunday) (see `engine/prompts/evergreen
 - [x] live-with-it: AI in the news: who writes what you read, and how to tell
 - [x] super-intelligence: What would a pause on advanced AI mean, and who is calling for one?
 - [x] understand: What is synthetic data, and why are AIs trained on AI-made text?
-- [ ] use: Using AI to plan workouts and track your fitness
-- [ ] understand: What is retrieval (RAG), and how does a chatbot look things up in your documents?
+- [x] use: Using AI to plan workouts and track your fitness
+- [x] understand: What is retrieval (RAG), and how does a chatbot look things up in your documents?
 - [ ] use: Using AI with spreadsheets: formulas, tidy data and charts
 - [ ] live-with-it: Someone made a deepfake of me: what to do and where to report it
 - [ ] super-intelligence: What is AI interpretability, and can we see inside a model?

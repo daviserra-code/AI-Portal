@@ -208,5 +208,17 @@
     "title": "The Labor Department and the Super Intelligence Force launch an \"SI Workforce Hub\"",
     "summary": "The US Labor Department, working with the White House Super Intelligence Force, launched siworkforcehub.gov to track AI's effect on jobs, combining federal data with data from more than 40 companies including Anthropic, Google and Microsoft. Its first analysis says SI is \"transforming jobs more than replacing workers\".",
     "source": "https://www.nextgov.com/artificial-intelligence/2026/12/trump-admin-launches-ai-workforce-hub-track-impacts-labor-market/417845/"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "The White House Super Intelligence Force tells agencies to use existing laws against SI harms",
+    "summary": "An 18-page memo from the Super Intelligence Force to the heads of federal agencies, released by the White House, sets out how existing laws apply to \"Super Intelligence (SI)\" across four areas: harms to children and families, fraud, cyberattacks and national security. It says \"Where an SI firm designs a product in an unlawful manner, it must be held responsible\" and that existing law can reach \"agentic SI systems\". It creates no new legal obligations.",
+    "source": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Sam Altman calls for a federal agency that could limit how smart AI can be",
+    "summary": "In a post on X, OpenAI's chief executive proposed a US federal agency covering only the most capable labs and systems that could cause catastrophic harm, with shared capability limits and safety cases required to go beyond them, and later a limit on how smart AI can be relative to people. He wrote of the need for federal direction \"as superintelligence comes into the world\". Senator Mark Warner said he did not think it would happen.",
+    "source": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
   }
 ]

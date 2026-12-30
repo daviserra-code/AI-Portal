@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFDF6"/>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="174" y="144" width="440" height="290" fill="#121212" stroke-width="8"/>
+    <rect x="160" y="130" width="440" height="290" fill="#FFFFFF" stroke-width="8"/>
+    <rect x="196" y="166" width="368" height="218" fill="#FFFFFF" stroke-width="5"/>
+    <polygon points="114,434 664,434 724,524 74,524" fill="#121212" stroke-width="8" transform="translate(14,14)"/>
+    <polygon points="100,420 660,420 720,510 60,510" fill="#FFFFFF" stroke-width="8"/>
+    <line x1="300" y1="466" x2="460" y2="466" stroke-width="5"/>
+    <path d="M 340 260 L 340 228 Q 340 196 380 196 Q 420 196 420 228 L 420 260" fill="none" stroke-width="8"/>
+    <rect x="320" y="258" width="120" height="94" fill="#FFFFFF" stroke-width="8"/>
+    <circle cx="380" cy="296" r="11" fill="#121212" stroke-width="5"/>
+    <line x1="380" y1="306" x2="380" y2="328" stroke-width="8"/>
+    <g transform="translate(14,14)">
+      <circle cx="880" cy="250" r="96" fill="#121212" stroke-width="8"/>
+      <polygon points="866,340 894,340 894,560 866,560" fill="#121212" stroke-width="8"/>
+      <polygon points="894,480 954,480 954,512 894,512" fill="#121212" stroke-width="8"/>
+      <polygon points="894,530 934,530 934,560 894,560" fill="#121212" stroke-width="8"/>
+    </g>
+    <polygon points="866,340 894,340 894,560 866,560" fill="#FFFFFF" stroke-width="8"/>
+    <polygon points="894,480 954,480 954,512 894,512" fill="#FFFFFF" stroke-width="8"/>
+    <polygon points="894,530 934,530 934,560 894,560" fill="#FFFFFF" stroke-width="8"/>
+    <circle cx="880" cy="250" r="96" fill="#FFD23F" stroke-width="8"/>
+    <circle cx="880" cy="220" r="30" fill="#FFFFFF" stroke-width="5"/>
+  </g>
+</svg>
