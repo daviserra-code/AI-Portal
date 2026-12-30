@@ -32,9 +32,10 @@ async function load(feed, fixtures) {
 
 export const readSeen = () => JSON.parse(fs.readFileSync(path.join(root, "engine/seen.json"), "utf8"));
 
-export async function collect({ hours = 48, fixtures = "" } = {}) {
+// skip: more links to leave out, such as those already drafted in open pull requests.
+export async function collect({ hours = 72, fixtures = "", skip = [] } = {}) {
   const { feeds } = JSON.parse(fs.readFileSync(path.join(root, "engine/feeds.json"), "utf8"));
-  const seen = new Set(readSeen().links);
+  const seen = new Set([...readSeen().links, ...skip]);
   const since = Date.now() - hours * 3600e3;
   const health = [];
   const items = [];
