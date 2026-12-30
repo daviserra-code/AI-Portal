@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/why-ai-answers-change.svg
 imageAlt: "Two green speech bubbles side by side above a pair of dice, one bubble holding three lines of writing and the other two lines and a yellow dot."

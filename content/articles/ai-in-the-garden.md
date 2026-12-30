@@ -5,7 +5,8 @@ pillar: use
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-in-the-garden.svg
 imageAlt: "A potted plant next to a phone whose screen shows the same plant and a chat bubble, with a magnifying glass and a yellow sun beside them."
