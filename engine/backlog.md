@@ -55,12 +55,22 @@ The writer runs (see `engine/prompts/evergreen.md`) and the daily engine, on any
 - [x] understand: What is synthetic data, and why are AIs trained on AI-made text?
 - [x] use: Using AI to plan workouts and track your fitness
 - [x] understand: What is retrieval (RAG), and how does a chatbot look things up in your documents?
-- [ ] use: Using AI with spreadsheets: formulas, tidy data and charts
-- [ ] live-with-it: Someone made a deepfake of me: what to do and where to report it
-- [ ] super-intelligence: What is AI interpretability, and can we see inside a model?
-- [ ] understand: Why does AI give a different answer when you ask the same question twice?
-- [ ] use: Using AI in the garden: identifying plants, spotting problems and planning beds
-- [ ] live-with-it: AI and your home: tenant screening, valuations and your rights
-- [ ] super-intelligence: What do AI safety institutes actually test?
-- [ ] understand: What is an embedding, and how does AI find things that are alike?
-- [ ] live-with-it: AI in policing: facial recognition, predictive tools and your rights
+- [x] use: Using AI with spreadsheets: formulas, tidy data and charts
+- [x] live-with-it: Someone made a deepfake of me: what to do and where to report it
+- [x] super-intelligence: What is AI interpretability, and can we see inside a model?
+- [x] understand: Why does AI give a different answer when you ask the same question twice?
+- [x] use: Using AI in the garden: identifying plants, spotting problems and planning beds
+- [x] live-with-it: AI and your home: tenant screening, valuations and your rights
+- [x] super-intelligence: What do AI safety institutes actually test?
+- [x] understand: What is an embedding, and how does AI find things that are alike?
+- [x] live-with-it: AI in policing: facial recognition, predictive tools and your rights
+- [ ] live-with-it: AI-generated reviews and fake shops: how to spot them online
+- [ ] super-intelligence: What did the global AI summits actually agree?
+- [ ] understand: What is prompt injection, and how can a web page trick an AI assistant?
+- [ ] use: Using AI to summarise long videos, podcasts and meetings
+- [ ] live-with-it: AI and insurance: pricing, claims and your rights
+- [ ] understand: What is model distillation, and how do big AIs teach small ones?
+- [ ] super-intelligence: What is compute governance, and can chips be used to control AI?
+- [ ] use: Using AI to write simple code when you are not a programmer
+- [ ] live-with-it: Talking AI toys: what they hear, what they say and what parents should check
+- [ ] understand: How do voice assistants turn your speech into answers?
