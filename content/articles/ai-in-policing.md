@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-in-policing.svg
 imageAlt: "A pink security camera on a pole pointing at three simple faceless figures, with a magnifying glass above them and a yellow notebook on the ground."

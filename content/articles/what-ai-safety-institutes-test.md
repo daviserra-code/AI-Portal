@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-ai-safety-institutes-test.svg
 imageAlt: "A purple crate on a workbench with its lid swung open and a pale blue box inside, a magnifying glass lying beside it and a yellow lamp hanging above."

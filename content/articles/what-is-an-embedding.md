@@ -5,7 +5,8 @@ pillar: understand
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-an-embedding.svg
 imageAlt: "A green sheet scattered with white dots, and a pink-handled magnifying glass over three dots huddled close together, one of them yellow."
