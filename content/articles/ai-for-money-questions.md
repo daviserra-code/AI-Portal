@@ -5,7 +5,8 @@ pillar: use
 format: Guide
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-for-money-questions.svg
 imageAlt: "A phone showing two chat bubbles, beside a long paper receipt and a yellow coin with a pink padlock resting on it."

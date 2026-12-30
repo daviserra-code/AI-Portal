@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2026-12-30"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-agi.svg
 imageAlt: "A football goal on small wheels being rolled sideways, with motion lines behind it and a yellow ball left on the ground some way behind."
