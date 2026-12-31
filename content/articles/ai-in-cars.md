@@ -10,8 +10,8 @@ approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/ai-in-cars.svg
 imageAlt: "A pink car seen from the side with an empty steering wheel inside, a road sign beside it and a yellow speech bubble above its roof."
-metaTitle: "AI in cars: self-driving, driver assistance and the EU"
-metaDescription: "What the self-driving levels mean, where robotaxis run in 2026, what the safety evidence says, what EU rules allow, and what data your car collects."
+metaTitle: "AI in cars: self-driving, robotaxis and EU rules"
+metaDescription: "Self-driving levels, where robotaxis run, safety evidence, EU rules, and what data your car collects."
 shortAnswer: "No car you can buy in Europe drives itself everywhere. Most new cars have assistance features, now mandatory in the EU, that brake, steer or warn, but you must keep watching the road. Fully driverless taxis carry paying passengers in parts of the US and China, while in Europe they are still in trials with safety staff on board."
 sources:
   - title: "ANSI Blog: SAE levels of driving automation (J3016, 2021)"
