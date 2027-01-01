@@ -10,8 +10,8 @@ approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-is-an-ai-benchmark.svg
 imageAlt: "A clipboard with a test sheet showing three ticked boxes and one empty one, next to a bar chart whose tallest bar is topped by a yellow star."
-metaTitle: "What is an AI benchmark? How to read AI test scores"
-metaDescription: "AI benchmarks are standard tests that let companies compare models. What they measure, why scores can mislead, and how to read a launch chart."
+metaTitle: "What is an AI benchmark? How to read model scores"
+metaDescription: "AI benchmarks compare models. What they measure, why scores can mislead, and how to read a launch chart."
 shortAnswer: "An AI benchmark is a fixed set of test questions or tasks, scored the same way for every AI model, so that models can be compared. Companies quote them because they are the simplest way to claim their model is better, but the best-known tests fill up within months, test questions leak into training data, and companies choose which scores to show. Treat a launch chart as an advert: useful, but check independent results and how close the task is to what you actually want to do."
 sources:
   - title: "Stanford HAI: AI Index Report 2026, technical performance chapter (PDF)"
