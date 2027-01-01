@@ -64,8 +64,8 @@ The writer runs (see `engine/prompts/evergreen.md`) and the daily engine, on any
 - [x] super-intelligence: What do AI safety institutes actually test?
 - [x] understand: What is an embedding, and how does AI find things that are alike?
 - [x] live-with-it: AI in policing: facial recognition, predictive tools and your rights
-- [ ] live-with-it: AI-generated reviews and fake shops: how to spot them online
-- [ ] super-intelligence: What did the global AI summits actually agree?
+- [x] live-with-it: AI-generated reviews and fake shops: how to spot them online
+- [x] super-intelligence: What did the global AI summits actually agree?
 - [ ] understand: What is prompt injection, and how can a web page trick an AI assistant?
 - [ ] use: Using AI to summarise long videos, podcasts and meetings
 - [ ] live-with-it: AI and insurance: pricing, claims and your rights
