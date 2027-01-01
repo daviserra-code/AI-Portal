@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect x="0" y="0" width="1200" height="675" fill="#FFFDF6"/>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+    <rect x="390" y="70" width="120" height="90" fill="#CFD8FF"/>
+    <rect x="690" y="70" width="120" height="90" fill="#CFD8FF"/>
+    <rect x="300" y="515" width="120" height="90" fill="#CFD8FF"/>
+    <rect x="540" y="515" width="120" height="90" fill="#CFD8FF"/>
+    <rect x="780" y="515" width="120" height="90" fill="#CFD8FF"/>
+    <rect x="1030" y="275" width="90" height="120" fill="#B8F2D0"/>
+  </g>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round" stroke-width="8">
+    <rect x="214" y="164" width="800" height="360" fill="#121212"/>
+    <rect x="200" y="150" width="800" height="360" fill="#E3D0FF"/>
+  </g>
+  <g stroke="#121212" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="520,240 680,225 700,430 540,445" fill="#FFFFFF" stroke-width="8"/>
+    <line x1="550" y1="280" x2="660" y2="270" stroke-width="5"/>
+    <line x1="554" y1="315" x2="664" y2="305" stroke-width="5"/>
+    <line x1="558" y1="350" x2="630" y2="343" stroke-width="5"/>
+    <circle cx="650" cy="395" r="26" fill="#FFD23F" stroke-width="5"/>
+    <rect x="270" y="200" width="70" height="50" fill="#FFFFFF" stroke-width="5"/>
+    <rect x="860" y="410" width="70" height="50" fill="#FFFFFF" stroke-width="5"/>
+    <line x1="380" y1="420" x2="460" y2="400" stroke-width="5"/>
+    <circle cx="880" cy="230" r="22" fill="#CFD8FF" stroke-width="5"/>
+  </g>
+</svg>
