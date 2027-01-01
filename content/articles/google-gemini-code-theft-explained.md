@@ -8,7 +8,8 @@ pillar: super-intelligence
 format: News explainer
 author: davide-serra
 datePublished: '2027-01-01'
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 metaTitle: What was stolen in the Google Gemini hack?
 metaDescription: >-
