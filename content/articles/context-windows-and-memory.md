@@ -66,7 +66,10 @@ You rarely see tokens directly. They matter because every limit on a chatbot, in
 
 The context window is everything the model can look at while it writes its next reply. Anthropic's documentation describes it as "all the text a language model can reference when generating a response, including the response itself", and calls it a "working memory" for the model, separate from what it learned in training.
 
-It helps to know what goes into that space. Not only your messages and the chatbot's replies, but also any files you attach, the hidden instructions the company gives the model, search results it fetches and, if memory is on, notes about you. OpenAI's pricing page makes this point directly: the figures it lists are shared totals, and the room left for your own words is smaller because system instructions, memory and the model's reasoning also take up space.
+It helps to know what goes into that space. Not only your messages and the chatbot's replies, but also any files you attach, the hidden instructions the company gives the model, search results it fetches and, if memory is on, notes about you. OpenAI's pricing page makes this point directly: the figures it lists
+
+ChatGPT's context window depends on your plan: 27K tokens on the free plan's fast model, 54K on Go/Plus/Business, and 128K on Pro. Reasoning models offer 256K on Go/Plus/Business and 400K on Pro. These totals include your messages, the model's replies, system instructions, and any memory notes.
+ are shared totals, and the room left for your own words is smaller because system instructions, memory and the model's reasoning also take up space.
 
 Think of a desk. Training is the library the model read years ago. The context window is the pile of papers on the desk today. If a page is not on the desk, the model cannot see it, however clearly you wrote it.
 
