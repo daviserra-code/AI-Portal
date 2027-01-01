@@ -5,7 +5,8 @@ pillar: live-with-it
 format: Explainer
 author: davide-serra
 datePublished: "2027-01-01"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/fake-reviews-and-fake-shops.svg
 imageAlt: "A white shop front with a pink striped awning and an empty doorway, beside a row of five pink stars, with a yellow magnifying glass over the middle star, which has a crack down it."

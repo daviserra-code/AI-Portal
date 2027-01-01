@@ -5,7 +5,8 @@ pillar: super-intelligence
 format: Explainer
 author: davide-serra
 datePublished: "2027-01-01"
-status: draft
+status: approved
+approvedBy: davide-serra
 madeWith: ai-assisted
 image: /illustrations/what-ai-summits-agreed.svg
 imageAlt: "A long lilac conference table seen from above, with six empty chairs around it and a single sheet of paper in the middle stamped with a yellow seal."
